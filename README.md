@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0493-reverse-pairs) |
+| [0540-single-element-in-a-sorted-array](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0775-global-and-local-inversions](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0775-global-and-local-inversions) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0493-reverse-pairs) |
+| [0540-single-element-in-a-sorted-array](https://github.com/mukhersaurish-oss/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
